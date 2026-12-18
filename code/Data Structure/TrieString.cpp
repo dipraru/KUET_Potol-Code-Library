@@ -8,9 +8,7 @@ struct TNode
         isTerm = false;
         cnt = 0;
         for (int i = 0; i < 26; i++)
-        {
             child[i] = nullptr;
-        }
     }
 };
 struct Trie
